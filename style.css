@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    padding: 0;
+    margin: 0;
+}
+
+.bg{
+    width:800px;
+    height: 100%;
+    background-color: #dddddd;
+}
+
+.form-cont{
+    border-radius: 30px;
+}
+
